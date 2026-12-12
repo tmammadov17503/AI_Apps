@@ -196,3 +196,16 @@ test("new AI workflow repositories are listed in GitHub Repos", () => {
     category: "github-repos",
   });
 });
+
+test("Founder Skill and Humanizer are listed in GitHub Repos", () => {
+  expectCatalogEntry({
+    name: "Founder Skill",
+    url: "https://github.com/Jakeschincariol/founder-skill",
+    category: "github-repos",
+  });
+  expectCatalogEntry({
+    name: "Humanizer",
+    url: "https://github.com/blader/humanizer",
+    category: "github-repos",
+  });
+});

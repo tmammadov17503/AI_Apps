@@ -35,6 +35,14 @@ test("InvoApp is listed in Markets & Signals", () => {
   });
 });
 
+test("OpenGym is listed in Utility & Lifestyle", () => {
+  expectCatalogEntry({
+    name: "OpenGym",
+    url: "https://opengym.ch",
+    category: "utility-life",
+  });
+});
+
 test("Baku Pulse is listed in My Apps", () => {
   expectCatalogEntry({
     name: "Baku Pulse",
@@ -206,6 +214,24 @@ test("Founder Skill and Humanizer are listed in GitHub Repos", () => {
   expectCatalogEntry({
     name: "Humanizer",
     url: "https://github.com/blader/humanizer",
+    category: "github-repos",
+  });
+});
+
+test("new trading repositories are listed in GitHub Repos", () => {
+  expectCatalogEntry({
+    name: "AI Trading Agent V2",
+    url: "https://github.com/Gajesh2007/ai-trading-agent-v2",
+    category: "github-repos",
+  });
+  expectCatalogEntry({
+    name: "TradingAgents",
+    url: "https://github.com/tauricresearch/tradingagents",
+    category: "github-repos",
+  });
+  expectCatalogEntry({
+    name: "Day Trader Skill",
+    url: "https://github.com/jakeschincariol/day-trader-skill",
     category: "github-repos",
   });
 });
